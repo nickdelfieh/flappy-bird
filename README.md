@@ -1,6 +1,6 @@
 # 🐦 ***Flappy Bird***
 
-***Flappy Bird*** (by ***nickdelfieh*** --- not original code by
+***Flappy Bird*** (by ***nickdelfieh*** --- original code by
 ChatGPT)
 
 This is a ***Flappy Bird*** clone made in ***Swift***.
