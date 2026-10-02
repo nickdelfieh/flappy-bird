@@ -14,7 +14,7 @@ This project is for ***learning and personal use only***.
 ## ⚙️ ***Requirements***
 
 -   ***macOS***
--   ***Xcode 26.1 or 26.2***
+-   ***Xcode 26.1 or 26.2*** (Bugs with Xcode 27 atleast i couldnt test anything except test the macos version)
 -   ***Apple ID***
 -   ***iPhone*** (iPads should work but are ***UNTESTED***)
 -   iPhone charging cable
